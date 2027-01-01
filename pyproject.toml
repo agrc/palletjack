@@ -38,7 +38,7 @@ tests = [
   "pdoc3>=0.10,<0.12",
   "pytest-cov>=3,<8",
   "pytest-instafail~=0.5",
-  "pytest-mock>=3.10,<3.16",
+  "pytest-mock>=3.10,<3.18",
   "pytest-watch~=4.2",
   "pytest>=6,<10",
   "requests-mock==1.*",
