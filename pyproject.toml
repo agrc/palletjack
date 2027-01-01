@@ -17,7 +17,7 @@ classifiers = [
 ]
 keywords = ["gis"]
 dependencies = [
-  "arcgis>=2.3,<2.4.3",
+  "arcgis>=2.3,<2.4.5",
   "geopandas>=0.14,<1.2",
   "geodatasets>=2023.12,<=2026.5.1",
   "pg8000>=1.29,<1.32",
